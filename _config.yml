@@ -1,8 +1,8 @@
 title: "League of Liouvillian"
 name: "Alan He"
 description: "Research notes on mathematics, computation, and the ideas connecting them."
-url: ""
-baseurl: "/LeagueOfLiouvillian"
+url: "https://alanhe-quantised.github.io"
+baseurl: ""
 theme: minima
 markdown: kramdown
 permalink: /:categories/:year/:month/:day/:title/
