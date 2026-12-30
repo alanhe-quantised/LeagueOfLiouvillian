@@ -1,0 +1,67 @@
+---
+---
+
+@import "minima";
+
+:root {
+  --ink: #17242b;
+  --muted: #65747a;
+  --paper: #fbfaf6;
+  --line: #dce2dd;
+  --accent: #b75f3b;
+  --green: #315b50;
+}
+
+html { background: var(--paper); }
+body {
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.wrapper { max-width: 920px; padding-inline: 32px; }
+.site-header { border-top: 4px solid var(--green); border-bottom: 1px solid var(--line); }
+.site-title, .site-title:visited { color: var(--ink); font-size: 19px; font-weight: 600; letter-spacing: -.03em; }
+.site-nav .page-link { color: var(--muted); font-family: system-ui, sans-serif; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); }
+.page-content { padding: 48px 0 72px; }
+
+.site-intro { max-width: 760px; padding: 54px 0 62px; }
+.eyebrow, .section-rule, .post-meta, .text-link {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.eyebrow { color: var(--accent); margin: 0 0 22px; }
+.site-intro h1 { font-size: clamp(42px, 7vw, 74px); font-weight: 500; letter-spacing: -.055em; line-height: 1.04; margin: 0 0 26px; }
+.site-intro h1 span { color: var(--green); }
+.intro-copy { color: #536269; font-size: 20px; line-height: 1.55; max-width: 590px; }
+.text-link { color: var(--green); display: inline-block; margin-top: 12px; text-decoration: none; }
+.text-link span { color: var(--accent); font-size: 16px; margin-left: 5px; }
+.section-rule { align-items: center; border-top: 1px solid var(--line); color: var(--muted); display: flex; justify-content: space-between; padding-top: 17px; }
+
+.post-list-heading { display: none; }
+.post-list { margin-left: 0; list-style: none; }
+.post-list li { border-bottom: 1px solid var(--line); padding: 28px 0 30px; }
+.post-link { color: var(--ink); font-size: 27px; letter-spacing: -.03em; }
+.post-link:hover { color: var(--green); text-decoration-color: var(--accent); }
+.post-meta { color: var(--muted); font-size: 10px; letter-spacing: .09em; }
+.post-excerpt { color: #536269; font-size: 16px; }
+.page-heading { font-size: 42px; letter-spacing: -.04em; }
+.post-title { font-size: clamp(38px, 6vw, 58px); letter-spacing: -.045em; }
+a, a:visited { color: var(--green); }
+a:hover { color: var(--accent); }
+blockquote { border-left-color: var(--accent); color: var(--muted); font-style: italic; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+@media (max-width: 600px) {
+  .wrapper { padding-inline: 20px; }
+  .page-content { padding-top: 26px; }
+  .site-intro { padding: 40px 0 45px; }
+  .site-intro h1 { font-size: 46px; }
+  .intro-copy { font-size: 18px; }
+}

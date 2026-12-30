@@ -1,0 +1,27 @@
+title: "League of Liouvillian"
+name: "Alan He"
+description: "Research notes on mathematics, computation, and the ideas connecting them."
+url: ""
+baseurl: "/LeagueOfLiouvillian"
+theme: minima
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+timezone: America/Los_Angeles
+
+author:
+  name: "Alan He"
+  bio: "Mathematics, computation, and curious ideas between them."
+
+header_pages:
+  - about.md
+
+minima:
+  skin: classic
+  social_links: []
+
+show_excerpts: true
+excerpt_separator: "<!--more-->"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
