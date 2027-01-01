@@ -8,9 +8,7 @@ markdown: kramdown
 permalink: /:categories/:year/:month/:day/:title/
 timezone: America/Los_Angeles
 
-author:
-  name: "Alan He"
-  bio: "Mathematics, computation, and curious ideas between them."
+author: "Alan He"
 
 header_pages:
   - about.md
